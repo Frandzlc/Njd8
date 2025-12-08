@@ -29,7 +29,7 @@
             "id": "squar_photo_bg_image_size",
             "type": "items",
             "format": "dropdown-list",
-            "label": "طريقة عرض الصور في قسم قائمة عناصر ",
+            "label": "طريقة عرض الصور في قسم قائمة عناصر",
             "description": null,
             "labelHTML": null,
             "icon": "sicon-list",
@@ -38,6 +38,11 @@
                     "label": "اظهار الصورة كاملةً في المنتصف (Contain)",
                     "value": "contain",
                     "key": "f4adec13-6e4c-654b-b978-b2807935ced9"
+                },
+                {
+                    "label": "بس",
+                    "value": "Value 3",
+                    "key": "a5605215-1a21-494f-a421-d25cae6086cb"
                 }
             ],
             "options": [
@@ -50,6 +55,11 @@
                     "label": "اظهار الصورة كاملةً في المنتصف (Contain)",
                     "value": "contain",
                     "key": "f4adec13-6e4c-654b-b978-b2807935ced9"
+                },
+                {
+                    "label": "بس",
+                    "value": "Value 3",
+                    "key": "a5605215-1a21-494f-a421-d25cae6086cb"
                 }
             ],
             "source": "Manual",
